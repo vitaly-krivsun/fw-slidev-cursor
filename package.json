@@ -1,0 +1,22 @@
+{
+  "name": "fw-slidev-cursor",
+  "version": "1.0.0",
+  "description": "Presentation about Rules, Commands and Skills for Agentic IDE",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "keywords": [
+    "slidev",
+    "presentation",
+    "agentic-ide"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@slidev/cli": "^52.11.4",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}
